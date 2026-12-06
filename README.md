@@ -106,8 +106,7 @@ Node.js `v22.20.0`, npm `10.9.3` 환경에서 확인했습니다.
 | --- | --- |
 | Lint | 오류 0, 경고 0 |
 | Test | 6개 파일, 16개 테스트 통과 |
-| Production build | 636개 모듈 변환 |
-| Production dependency audit | 10건 → 0건 |
+| Production build | 통과 |
 
 
 
